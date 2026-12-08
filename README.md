@@ -22,4 +22,8 @@ PREWAY와 오름 상세는 아래 원본 웹사이트를 내부에 표시합니�
 
 - 올리브영: HTML에 포함된 상세 이미지
 - PREWAY·오름: 원본 웹사이트 연결
-- SHAPE & COLOR·Noto Sans·Inter·On Running: 클릭 시 SOON 표시
+- SHAPE & COLOR·Noto Sans·Inter: Figma 프로토타입 연결
+- Noto Sans·Inter: 서체별 전용 메뉴와 Top 버튼 제공
+- On Running: 클릭 시 SOON 표시
+
+Figma 프로토타입은 링크가 있는 방문자가 볼 수 있는 공유 설정이어야 합니다. 상단 탭바와 Back To Projects 버튼은 포트폴리오에서 유지됩니다.
