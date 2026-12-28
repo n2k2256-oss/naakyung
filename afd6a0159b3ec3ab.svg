@@ -1,0 +1,21 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="46.2904" height="152.095" viewBox="0 0 46.2904 152.095" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 148">
+<path id="Vector 87 (Stroke)" d="M23.1445 101.445V39.7783C23.1445 39.7783 23.1445 39.7773 21.1607 39.7773C19.177 39.7773 19.177 39.7783 19.177 39.7783V101.445C19.177 106.901 18.8704 110.001 18.0882 112.254C17.3421 114.402 16.1151 115.915 13.8146 118.089C13.0354 118.825 13.028 120.027 13.7981 120.772C14.5682 121.517 15.825 121.524 16.6042 120.788C19.0648 118.463 20.814 116.442 21.8533 113.449C22.8564 110.561 23.1445 106.913 23.1445 101.445Z" fill="#74C850" fill-opacity="0.84"/>
+<rect id="Rectangle 4270" x="7.71484" y="72.7422" width="26.4513" height="72.741" rx="5" fill="#74D941"/>
+<rect id="Rectangle 4271" x="1.5" y="38.9727" width="38.8812" height="111.622" rx="6.5" stroke-width="3" stroke="#11261A"/>
+<rect id="Rectangle 4278" x="11.4199" y="1.5" width="33.3705" height="6.91922" rx="1.5" stroke-width="3" stroke="#11261A"/>
+<mask id="stroke0_0_67" fill="white">
+<path d="M16 7.39453H26V26.3945H16V7.39453Z"/>
+</mask>
+<path id="Rectangle 4277" d="M16 7.39453H26V26.3945H16V7.39453Z" stroke-width="6" stroke="#11261A" mask="url(#stroke0_0_67)"/>
+<mask id="stroke1_0_67" fill="white">
+<path d="M7 34.3945C7 31.6331 9.23858 29.3945 12 29.3945H30C32.7614 29.3945 35 31.6331 35 34.3945V40.3945H7V34.3945Z"/>
+</mask>
+<path id="Rectangle 4275" d="M35 40.3945V34.3945C35 31.6331 32.7614 29.3945 30 29.3945H12C9.23858 29.3945 7 31.6331 7 34.3945V40.3945H35Z" stroke-width="6" stroke="#11261A" mask="url(#stroke1_0_67)"/>
+<mask id="stroke2_0_67" fill="white">
+<path d="M11 26.3945C11 24.7377 12.3431 23.3945 14 23.3945H28C29.6569 23.3945 31 24.7377 31 26.3945V32.3945H11V26.3945Z"/>
+</mask>
+<path id="Rectangle 4276" d="M31 32.3945V26.3945C31 24.7377 29.6569 23.3945 28 23.3945H14C12.3431 23.3945 11 24.7377 11 26.3945V32.3945H31Z" stroke-width="6" stroke="#11261A" mask="url(#stroke2_0_67)"/>
+<path id="Vector 113" d="M29.7578 79.3516V106.905" stroke-width="2.5" stroke-linecap="round" stroke="#ADEE91"/>
+</g>
+</svg>
