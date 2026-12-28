@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="77.1495" height="154.297" viewBox="0 0 77.1495 154.297" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 145">
+<mask id="stroke0_0_58" fill="white">
+<path d="M15.4297 74.4336C15.4297 71.6722 17.6683 69.4336 20.4297 69.4336H55.6173C58.3787 69.4336 60.6173 71.6722 60.6173 74.4336V81.5571H15.4297V74.4336Z"/>
+</mask>
+<path id="Rectangle 4256" d="M60.6173 81.5571V74.4336C60.6173 71.6722 58.3787 69.4336 55.6173 69.4336H20.4297C17.6683 69.4336 15.4297 71.6722 15.4297 74.4336V81.5571H60.6173Z" stroke-width="6" stroke="#11261A" mask="url(#stroke0_0_58)"/>
+<mask id="stroke1_0_58" fill="white">
+<path d="M24.2461 5C24.2461 2.23857 26.4847 0 29.2461 0H47.9016C50.663 0 52.9016 2.23858 52.9016 5V72.741H24.2461V5Z"/>
+</mask>
+<path id="Rectangle 4257" d="M52.9016 72.741V5C52.9016 2.23858 50.663 0 47.9016 0H29.2461C26.4847 0 24.2461 2.23857 24.2461 5V72.741H52.9016Z" stroke-width="6" stroke="#11261A" mask="url(#stroke1_0_58)"/>
+<rect id="Rectangle 4255" x="7.71484" y="106.906" width="61.7196" height="39.6769" rx="5" fill="#74D941"/>
+<path id="Vector 80 (Stroke)" d="M40.7788 111.316L42.9831 126.975H34.166L36.3703 111.316H40.7788Z" fill="#66BF39"/>
+<path id="Vector 107" d="M38.5742 81.5586V112.418" stroke-width="3.5" stroke-linecap="round" stroke="#66BF39"/>
+<rect id="Rectangle 4254" x="1.5" y="79.75" width="74.1495" height="73.0474" rx="6.5" stroke-width="3" stroke="#11261A"/>
+<path id="Vector 106" d="M63.9238 111.316L63.9238 128.951" stroke-width="2.5" stroke-linecap="round" stroke="#DDFFCC" stroke-opacity="0.65"/>
+</g>
+</svg>
