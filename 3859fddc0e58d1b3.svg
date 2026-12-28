@@ -1,0 +1,19 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="89.2722" height="141.972" viewBox="0 0 89.2722 141.972" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 135">
+<rect id="Rectangle 4250" x="1.5" y="22.2363" width="42.1876" height="118.235" rx="6.5" stroke-width="3" stroke="#11261A"/>
+<rect id="Rectangle 4252" x="6.61328" y="58.209" width="31.9619" height="77.1495" rx="5" fill="#74D941"/>
+<mask id="stroke0_0_97" fill="white">
+<path d="M9 14.4961C9 11.7347 11.2386 9.49609 14 9.49609H32C34.7614 9.49609 37 11.7347 37 14.4961V23.4961H9V14.4961Z"/>
+</mask>
+<path id="Rectangle 4251" d="M37 23.4961V14.4961C37 11.7347 34.7614 9.49609 32 9.49609H14C11.2386 9.49609 9 11.7347 9 14.4961V23.4961H37Z" stroke-width="6" stroke="#11261A" mask="url(#stroke0_0_97)"/>
+<path id="Vector 105" d="M33.0645 64.2715L33.0645 114.97" stroke-width="2" stroke-linecap="round" stroke="#DDFFCC" stroke-opacity="0.65"/>
+<g id="Group 133">
+<path id="Vector 106" d="M71.6367 97.8858L71.6367 2" stroke-width="4" stroke-linecap="round" stroke="#11261A"/>
+<ellipse id="Ellipse 102" cx="71.6382" cy="15.7782" rx="6.61281" ry="1.6532" fill="#11261A"/>
+<rect id="Rectangle 4253" x="55.5039" y="99.3867" width="32.2683" height="41.0854" rx="6.5" stroke-width="3" stroke="#11261A"/>
+<ellipse id="Ellipse 101" cx="71.6382" cy="20.1845" rx="6.61281" ry="1.6532" fill="#11261A"/>
+<ellipse id="Ellipse 103" cx="71.6382" cy="11.368" rx="6.61281" ry="1.6532" fill="#11261A"/>
+<ellipse id="Ellipse 104" cx="71.6382" cy="6.9618" rx="6.61281" ry="1.6532" fill="#11261A"/>
+</g>
+</g>
+</svg>
