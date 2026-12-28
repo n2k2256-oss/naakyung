@@ -1,0 +1,44 @@
+.oreum-controls .door { position: absolute; left: 1113px; top: 125px; width: 235px; height: 341px; perspective: 900px; cursor: pointer; }
+.oreum-controls .door .lf { position: absolute; inset: 0; border: 5px solid #ff6a00; border-bottom: 0; border-radius: 20px 20px 0 0; background: #fff; transform-origin: 0 50%; transition: transform .9s cubic-bezier(.3, .7, .2, 1); }
+.oreum-controls .door .lf::after { content: ""; position: absolute; right: 22px; top: 170px; width: 14px; height: 14px; border-radius: 50%; background: #ff6a00; }
+.oreum-controls .door .in-l { position: absolute; inset: 0; border-radius: 20px 20px 0 0; background: linear-gradient(#fff6ee, #ffd9bd); }
+.oreum-controls .door.open .lf, .oreum-controls .door:hover .lf { transform: rotateY(-62deg); }
+.oreum-controls .door.open ~ .glow, .oreum-controls .door:hover ~ .glow { background: linear-gradient(rgba(255, 255, 255, .55), rgba(255, 255, 255, 0)); }
+.oreum-controls .czc { border-radius: 40px; overflow: hidden; }
+.oreum-controls .czsn { overflow: hidden; background: #fff; }
+.oreum-controls .czin { position: absolute; left: 0; top: 0; width: 402px; transform-origin: 0 0; color: #111; letter-spacing: -0.02em; }
+.oreum-controls .czin [hidden] { display: none !important; }
+.oreum-controls .czsc { position: absolute; left: 0; top: 0; width: 402px; height: 874px; opacity: 0; transition: opacity .45s ease; }
+.oreum-controls .czsc.on { opacity: 1; }
+.oreum-controls .czr > .czsc { width: 100%; height: 100%; }   /* the right phone shows whole app screens (402 × 874 at 2×) */
+.oreum-controls .czr > .isl { position: absolute; left: 50%; top: 9px; width: 99px; height: 29px; border-radius: 15px; background: #000; translate: -50% 0; z-index: 3; }
+.oreum-controls .czr > .hi { position: absolute; left: 50%; bottom: 8.5px; width: 141px; height: 3.5px; border-radius: 2px; background: #ccc; translate: -50% 0; z-index: 3; }
+.oreum-controls .czp { position: absolute; height: 36px; width: auto; opacity: 0; transform: translate(-50%, -50%) scale(.5); transition: opacity .25s, transform .4s cubic-bezier(.3, 1.6, .5, 1), left .45s, top .45s; filter: drop-shadow(0 2px 3px rgba(0, 0, 0, .25)); }
+.oreum-controls .czp[data-prop="ticket"] { height: 26px; }
+.oreum-controls .czp.on { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+.oreum-controls .czin .isl { position: absolute; left: 50%; top: 11px; width: 125px; height: 37px; border-radius: 19px; background: #000; translate: -50% 0; z-index: 3; }
+.oreum-controls .czs { position: absolute; left: 0; right: 0; bottom: 0; background: #fff; border-radius: 22px 22px 0 0; z-index: 2; }
+.oreum-controls .czs .hd { position: absolute; left: 149px; top: 12px; width: 105px; height: 5px; border-radius: 3px; background: #ccc; }
+.oreum-controls .czs .tt { position: absolute; left: 25px; top: 40px; font-size: 18px; font-weight: 700; line-height: 1.3; }
+.oreum-controls .czs .x { position: absolute; left: 353px; top: 43px; width: 19px; height: 19px; }
+.oreum-controls .czbs { position: absolute; left: 27px; top: 78px; display: flex; gap: 9px; }
+.oreum-controls .czb { height: 38px; padding: 0 15px; border-radius: 19px; background: #f3f3f3; color: #222; font: 600 13px/38px 'Pretendard', sans-serif; letter-spacing: -0.26px; white-space: nowrap; transition: background .2s, color .2s; }
+.oreum-controls .czb.on { background: #111; color: #fff; }
+.oreum-controls button.czb:not(.on):hover { background: #e6e6e6; }
+.oreum-controls .czg { position: absolute; left: 27px; top: 134px; width: 348px; display: grid; grid-template-columns: repeat(3, 106px); column-gap: 15px; row-gap: 9px; }
+.oreum-controls .czt { position: relative; display: block; width: 106px; height: 107px; border-radius: 9px; background: #fff; box-shadow: 0 1px 6px rgba(0, 0, 0, .08); overflow: hidden; text-align: center; transition: box-shadow .2s, transform .2s; }
+.oreum-controls .czt::after { content: ''; position: absolute; inset: 0; border-radius: inherit; border: 1.5px solid transparent; transition: border-color .2s; pointer-events: none; }
+.oreum-controls .czt.on::after { border-color: #ff6a00; }
+.oreum-controls .czt .im { position: absolute; left: 0; top: 0; width: 106px; height: 86px; display: grid; place-items: center; overflow: hidden; }
+.oreum-controls [data-pane="bg"] .czt .im img { width: 100%; height: 100%; object-fit: cover; }
+.oreum-controls [data-pane="prop"] .czt .im img { max-width: 58px; max-height: 58px; }
+.oreum-controls [data-pane="prop"] .czt[data-prop="none"] .im img { max-width: 40px; opacity: .75; }
+.oreum-controls [data-pane="prop"] .czt[data-prop="ticket"] .im img { max-width: 74px; }
+.oreum-controls .czt em { position: absolute; left: 0; right: 0; bottom: 4px; font: 500 11px/14px 'Pretendard', sans-serif; font-style: normal; color: #222; letter-spacing: -0.22px; }
+.oreum-controls .czt.on em { color: #ff6a00; font-weight: 600; }
+.oreum-controls button.czt:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0, 0, 0, .12); }
+.oreum-controls button.czt:focus-visible, .oreum-controls button.czb:focus-visible { outline: 2px solid #111; outline-offset: 2px; }
+.oreum-controls .czempty { height: 223px; display: grid; place-items: center; }
+.oreum-controls .czempty p { font-size: 14px; color: rgba(0, 0, 0, .45); }
+.oreum-controls .czs .sv { position: absolute; left: 27px; right: 27px; bottom: 43px; height: 60px; border-radius: 10px; background: #ff6a00; color: #fff; display: grid; place-items: center; font-size: 14px; font-weight: 600; letter-spacing: -0.28px; }
+.oreum-controls .czr .czs .sv { bottom: 43px; }
