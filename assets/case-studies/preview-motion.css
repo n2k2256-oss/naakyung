@@ -1,0 +1,19 @@
+.case-hover-keyword{cursor:default;outline-offset:8px}
+.case-hover-keyword,.case-hover-keyword *{transition:color .3s ease,filter .3s ease}
+body[data-project="preway"] .case-hover-keyword:hover *,body[data-project="preway"] .case-hover-keyword:focus-visible *{color:#196eff!important}
+.olive-keyword-hit{position:absolute;left:95px;width:1720px;height:180px;border:0;background:transparent;cursor:default;padding:0;z-index:2}
+.olive-keyword-hit:focus-visible{outline:2px solid #74d941;outline-offset:-2px}
+.olive-keyword-active{filter:invert(66%) sepia(70%) saturate(575%) hue-rotate(51deg) brightness(103%) contrast(83%)}
+.coral-icon{cursor:pointer;outline-offset:8px}.coral-icon object{pointer-events:none}
+.coral-icon:focus-visible{outline:2px solid #ff7575}
+.case-typed-char{display:inline;white-space:pre-wrap}
+body[data-project="oreum"] [data-node-id="559:7362"],body[data-project="oreum"] [data-node-id="559:7368"],body[data-project="oreum"] [data-node-id="559:7374"]{border:0!important}
+body[data-project="oreum"] [data-node-id="559:7364"] img,body[data-project="oreum"] [data-node-id="559:7370"] img,body[data-project="oreum"] [data-node-id="559:7376"] img{filter:invert(48%) sepia(97%) saturate(2938%) hue-rotate(359deg) brightness(102%) contrast(107%)}
+[data-node-id="542:5198"],[data-node-id="542:5203"]{transition-duration:.9s!important}
+.preview-step{transition:top .55s ease,height .55s ease}
+@media(prefers-reduced-motion:reduce){.case-hover-keyword *,.preview-step{transition:none!important}}
+
+body[data-project="preway"] .case-hovered *{color:#196eff!important}.preway-keyword-hit:focus-visible{outline:2px solid #196eff;outline-offset:-4px}
+
+[data-node-id="559:7703"] [data-name="Paste content here"]{mask-image:url("media/oreum-right-mask.webp")!important;mask-size:1357.617px 1017.963px!important;mask-position:-438.826px -146.537px!important;mask-repeat:no-repeat;mask-mode:alpha;overflow:hidden}
+[data-node-id="559:7708"]{mask-image:url("media/oreum-left-mask.webp")!important;mask-repeat:no-repeat;mask-mode:alpha;overflow:hidden}

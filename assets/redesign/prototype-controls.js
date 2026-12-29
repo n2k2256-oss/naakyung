@@ -29,7 +29,9 @@ document.querySelectorAll('[data-prototype-node]').forEach(button => {
 document.querySelectorAll('.prototype-top').forEach(button => {
   button.addEventListener('click', () => {
     const detail = button.closest('.detail');
-    const node = new URL(detail.querySelector('iframe').dataset.src).searchParams.get('node-id');
+    const localFrame=detail.querySelector('iframe');
+    if(new URL(localFrame.dataset.src,location.href).origin===location.origin){localFrame.contentWindow.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});return;}
+    const node = new URL(localFrame.dataset.src).searchParams.get('node-id');
     loadPrototypeNode(detail, node);
   });
 });

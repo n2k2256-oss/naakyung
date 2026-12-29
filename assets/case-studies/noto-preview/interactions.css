@@ -1,0 +1,26 @@
+:root{--study-gray:#fff67d}
+.glyph-row{display:flex;justify-content:space-between;white-space:nowrap!important;letter-spacing:0!important}
+.glyph-row .reveal-letter{display:inline-block;color:#000}
+.feature-study{cursor:pointer;outline-offset:8px}
+.feature-study .feature-gray{opacity:0;transition:opacity .24s ease;pointer-events:none}
+.feature-study [data-node-id="583:3358"]{background:var(--study-gray)!important}
+.feature-study [data-node-id="583:3354"] img,.feature-study [data-node-id="583:3344"] img{filter:brightness(0) saturate(100%) invert(91%) sepia(55%) saturate(570%) hue-rotate(351deg) brightness(104%) contrast(102%)}
+.reveal-letter{opacity:0}
+.feature-study:hover .feature-gray,.feature-study:focus-visible .feature-gray,.feature-study.is-active .feature-gray{opacity:1}
+.feature-study object{pointer-events:none}
+.tracking-study>p{white-space:nowrap!important}
+.tracking-study{cursor:default}
+.tracking-letter{position:relative;display:inline-block;white-space:pre}
+.tracking-letter::after{content:'';position:absolute;z-index:-1;right:-.07em;top:.22em;width:.14em;height:1em;background:var(--study-gray);opacity:0;transition:opacity .2s}
+.tracking-study:hover .tracking-letter::after,.tracking-study:focus-visible .tracking-letter::after{opacity:1}
+.tracking-letter{isolation:isolate}
+.leading-study p{white-space:nowrap!important;position:relative;isolation:isolate}
+.leading-study p::after{content:'';position:absolute;z-index:-1;left:0;right:0;bottom:0;height:calc((var(--study-leading) - 1)*1em);background:var(--study-gray);opacity:0;transition:opacity .2s}
+.leading-study:hover p:not(:last-child)::after,.leading-study:focus-visible p:not(:last-child)::after{opacity:1}
+.weight-glyphs{display:grid!important;grid-template-columns:repeat(10,minmax(0,1fr));align-items:center;white-space:nowrap!important;letter-spacing:0!important}
+.weight-glyphs>span{display:block;text-align:center;line-height:1.5}
+[data-node-id="598:3669"],[data-node-id="598:3679"],[data-node-id="598:3671"]{width:821px!important;white-space:nowrap!important;word-break:keep-all!important}
+@media(prefers-reduced-motion:reduce){.feature-gray,.tracking-letter::after,.leading-study p::after{transition:none}.reveal-letter{opacity:1!important}}
+
+/* Static scroll content */
+.reveal-letter{opacity:1!important;transform:none!important}

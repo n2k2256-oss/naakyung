@@ -1,7 +1,7 @@
 'use strict';
 const navLinks=[...document.querySelectorAll('.gnb nav a')];
 const pages=[...document.querySelectorAll('main>.page')];
-let activePage='work';
+let activePage='home';
 let worksScroll=0;
 function setActiveNav(hash){navLinks.forEach(link=>{if(link.hash===hash)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current');});}
 function showDetail(id){
@@ -18,14 +18,14 @@ function showDetail(id){
 }
 function resizeContactRule(){const image=document.querySelector('.contact-rule img');image.style.transform='scaleX('+(image.parentElement.clientWidth/1720)+')';}
 function route(hash=location.hash,push=false){
- let id=(hash||'#work').slice(1);
+ let id=(hash||'#home').slice(1);
  if(id==='orbit')id='work';
  const detail=id.startsWith('project-')?document.getElementById(id):null;
  if(detail){if(!document.body.classList.contains('detail-open'))worksScroll=window.scrollY;activePage='work';showDetail(id);setActiveNav('#work');}
  else{
-  if(!['work','about','contact'].includes(id))id='work';
+  if(!['home','work','about','contact'].includes(id))id='work';
   const wasDetail=document.body.classList.contains('detail-open');showDetail(null);activePage=id;setActiveNav('#'+id);
-  const top=wasDetail&&id==='work'?worksScroll:document.getElementById(id).offsetTop;
+  const top=wasDetail&&id==='work'?worksScroll:Math.max(0,document.getElementById(id).offsetTop-(id==='about'?parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--header-height'))||72:0));
   window.scrollTo({top,behavior:push&&!wasDetail&&!matchMedia('(prefers-reduced-motion: reduce)').matches?'smooth':'instant'});resizeContactRule();
  }
  if(push)history.pushState(null,'','#'+id);
@@ -40,7 +40,7 @@ addEventListener('hashchange',()=>route());
 addEventListener('keydown',event=>{if(event.key==='Escape'&&document.body.classList.contains('detail-open'))route('#work',true);});
 addEventListener('resize',resizeContactRule);
 let scrollTick=false;
-function updateScrollNav(){scrollTick=false;if(document.body.classList.contains('detail-open'))return;const position=scrollY+innerHeight*.35;let current='work';for(const page of pages){if(page.offsetTop<=position)current=page.id;}activePage=current;setActiveNav('#'+current);}
+function updateScrollNav(){scrollTick=false;if(document.body.classList.contains('detail-open'))return;const position=scrollY+innerHeight*.35;let current='home';for(const page of pages){if(page.offsetTop<=position)current=page.id;}activePage=current;setActiveNav('#'+current);}
 addEventListener('scroll',()=>{if(!scrollTick){scrollTick=true;requestAnimationFrame(updateScrollNav);}},{passive:true});
 const filters=[...document.querySelectorAll('[data-filter]')];
 function filterWorks(button){const category=button.dataset.filter;filters.forEach(filter=>{const selected=filter===button;filter.setAttribute('aria-selected',String(selected));filter.tabIndex=selected?0:-1;});document.querySelectorAll('.work-card').forEach(card=>card.hidden=category!=='all'&&card.dataset.category!==category);document.getElementById('works-grid').setAttribute('aria-labelledby',button.id);}
@@ -52,12 +52,6 @@ route();
  const motionPreference=matchMedia('(prefers-reduced-motion: reduce)');
  const rows=[...document.querySelectorAll('#about .profile-row')];
  let rowAnimations=[];
- const aboutObserver=new IntersectionObserver(entries=>{
-  if(!entries.some(entry=>entry.isIntersecting))return;
-  if(!motionPreference.matches)rowAnimations=rows.map((row,index)=>row.animate([{opacity:0,translate:'0 24px'},{opacity:1,translate:'0 0'}],{duration:560,delay:index*150,easing:'cubic-bezier(.2,.7,.2,1)',fill:'backwards'}));
-  aboutObserver.disconnect();
- },{threshold:.15,rootMargin:'0px 0px -8% 0px'});
- const table=document.querySelector('#about .profile-table');if(table)aboutObserver.observe(table);
  const email=document.querySelector('.contact-email');if(!email)return;
  const address=email.textContent.trim();let typingTimer,typed=0,started=false;
  email.setAttribute('aria-label',address);email.classList.add('email-typewriter');
@@ -65,8 +59,7 @@ route();
  const text=document.createElement('span');text.className='email-typed';text.textContent=address;text.setAttribute('aria-hidden','true');email.replaceChildren(measure,text);
  const finish=()=>{clearTimeout(typingTimer);typed=address.length;text.textContent=address;email.classList.remove('is-typing');};
  const tick=()=>{text.textContent=address.slice(0,++typed);if(typed<address.length)typingTimer=setTimeout(tick,46);else typingTimer=setTimeout(finish,350);};
- const emailObserver=new IntersectionObserver(entries=>{if(started||!entries.some(entry=>entry.isIntersecting))return;started=true;emailObserver.disconnect();if(motionPreference.matches)return;typed=0;text.textContent='';email.classList.add('is-typing');typingTimer=setTimeout(tick,140);},{threshold:.8});
- emailObserver.observe(email);email.addEventListener('focus',finish);
+ email.addEventListener('focus',finish);
  motionPreference.addEventListener('change',()=>{if(motionPreference.matches){rowAnimations.forEach(animation=>animation.cancel());finish();}});
 })();
 
